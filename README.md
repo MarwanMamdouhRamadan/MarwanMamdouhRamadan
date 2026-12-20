@@ -13,7 +13,7 @@
   <a href="mailto:marwan.0523016@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-7C3AED?style=for-the-badge&labelColor=0B0F19" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=06B6D4&labelColor=0B0F19&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=MarwanMamdouhRamadan&label=PROFILE%20VIEWS&color=06B6D4&labelColor=0B0F19&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -82,10 +82,10 @@ public sealed class MarwanMamdouh
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-0B0F19?style=flat-square&color=0B0F19&label=MOBILE&labelColor=06B6D4" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0B0F19?style=flat-square&label=LANG&labelColor=2563EB" alt="Dart" />
-  <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-0B0F19?style=flat-square&label=WEB&labelColor=7C3AED" alt="Web" />
-  <img src="https://img.shields.io/badge/Git%20%2F%20GitHub%20%2F%20Postman-0B0F19?style=flat-square&label=TOOLS&labelColor=FF2E93" alt="Tools" />
+  <img src="https://img.shields.io/badge/MOBILE-Flutter-0B0F19?style=flat-square&labelColor=06B6D4" alt="Flutter" />
+  <img src="https://img.shields.io/badge/LANG-Dart-0B0F19?style=flat-square&labelColor=2563EB" alt="Dart" />
+  <img src="https://img.shields.io/badge/WEB-HTML%20%2F%20CSS%20%2F%20JS-0B0F19?style=flat-square&labelColor=7C3AED" alt="Web" />
+  <img src="https://img.shields.io/badge/TOOLS-Git%20%2F%20GitHub%20%2F%20Postman-0B0F19?style=flat-square&labelColor=FF2E93" alt="Tools" />
 </p>
 
 <br />
@@ -152,22 +152,22 @@ A mobile experience connected directly to backend services, built with speed and
 ### `04 // LIVE SIGNAL`
 
 <p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=false&hide_border=true&bg_color=0b0f19&title_color=ff2e93&text_color=e2e8f0&ring_color=06b6d4" alt="GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0b0f19&title_color=06b6d4&text_color=e2e8f0" alt="Top Languages" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=MarwanMamdouhRamadan&show_icons=false&hide_border=true&bg_color=0b0f19&title_color=ff2e93&text_color=e2e8f0&ring_color=06b6d4" alt="GitHub Stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarwanMamdouhRamadan&layout=compact&hide_border=true&bg_color=0b0f19&title_color=06b6d4&text_color=e2e8f0" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0b0f19&ring=ff2e93&fire=06b6d4&currStreakLabel=06b6d4&currStreakNum=ffffff&sideNums=ffffff&sideLabels=cbd5e1&dates=94a3b8&stroke=7c3aed" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=MarwanMamdouhRamadan&hide_border=true&background=0b0f19&ring=ff2e93&fire=06b6d4&currStreakLabel=06b6d4&currStreakNum=ffffff&sideNums=ffffff&sideLabels=cbd5e1&dates=94a3b8&stroke=7c3aed" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0b0f19&color=e2e8f0&line=ff2e93&point=06b6d4&area=true&area_color=7c3aed&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MarwanMamdouhRamadan&bg_color=0b0f19&color=e2e8f0&line=ff2e93&point=06b6d4&area=true&area_color=7c3aed&hide_border=true" alt="Contribution Activity Graph" />
 </p>
 
-<!-- Uncomment after adding the vivid snake workflow below -->
+<!-- Uncomment after adding the vivid snake workflow (.github/workflows/snake.yml) -->
 <!--
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-vivid.svg" alt="Animated Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/MarwanMamdouhRamadan/MarwanMamdouhRamadan/output/github-contribution-grid-snake-vivid.svg" alt="Animated Contribution Snake" />
 </p>
 -->
 
