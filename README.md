@@ -1,161 +1,178 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:512bd4&height=200&section=header&text=Marwan%20Mamdouh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%7C%20.NET%20Developer%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" alt="Marwan Mamdouh Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e93,35:7c3aed,70:2563eb,100:06b6d4&height=230&section=header&text=MARWAN%20MAMDOUH&fontSize=52&fontColor=ffffff&animation=scaleIn&fontAlignY=37&desc=BACKEND%20ENGINEER%20%2F%20.NET%20DEVELOPER%20%2F%20PROBLEM%20SOLVER&descSize=16&descAlignY=58" alt="Marwan Mamdouh Banner" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+scalable+.NET+8+backends;Clean+Architecture+%26+SOLID+principles;Problem+solving+%26+algorithms;Build+it+clean%2C+scale+it+right." alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=06B6D4&background=0B0F19&center=true&vCenter=true&width=720&height=52&lines=%3E+Architecting+scalable+.NET+8+backends;%3E+Clean+Architecture+%2B+SOLID+by+default;%3E+Turning+complex+problems+into+clean+code;%3E+Build+it+clean.+Scale+it+right." alt="Animated Intro Terminal" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/marwan-elnakeeb">
-    <img src="https://img.shields.io/badge/LinkedIn-Marwan%20Mamdouh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF2E93?style=for-the-badge&labelColor=0B0F19" alt="LinkedIn" />
   </a>
   <a href="mailto:marwan.0523016@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-7C3AED?style=for-the-badge&labelColor=0B0F19" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=512bd4&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=06B6D4&labelColor=0B0F19&style=for-the-badge" alt="Profile Views" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e93,35:7c3aed,70:2563eb,100:06b6d4&height=4&animation=fadeIn" alt="Vivid Divider" />
+</p>
 
-## 🚀 About Me
+### `01 // WHO I AM`
+
+I design backend systems meant to **outlast the first release**. My work centers on the **.NET ecosystem** — combining clean architecture, disciplined database design, and algorithmic thinking to build software that stays fast, readable, and easy to scale.
 
 ```csharp
-public class MarwanMamdouh
+public sealed class MarwanMamdouh
 {
-    public string Role = "Backend Developer (.NET)";
-    public string Passion = "Designing and building scalable, maintainable systems";
+    public string Role    => "Backend Developer (.NET)";
+    public string Focus   => "Scalable, maintainable systems";
+    public string Motto   => "Build it clean, scale it right.";
 
-    public List<string> Skills = new()
-    {
+    public string[] CoreStack =>
+    [
         ".NET 8 & ASP.NET Core",
         "Entity Framework Core & LINQ",
         "SQL Server & Database Design",
         "RESTful APIs",
-        "Clean Architecture",
-        "SOLID Principles & Dependency Injection",
-        "Flutter (Mobile Development)",
-        "Git & GitHub",
-        "Problem Solving & Algorithms"
-    };
+        "Clean Architecture & SOLID",
+        "Flutter (Mobile) & WPF (Desktop)"
+    ];
 }
 ```
 
 <details>
-<summary><b>🔥 Click to explore Highlights & What Makes Me Different</b></summary>
+<summary><b>EXPAND // Engineering Philosophy & What Sets Me Apart</b></summary>
 
 <br />
 
-### 🔥 Highlights
-- ⚙️ Building **robust backend systems** with a strong focus on scalability and performance
-- 🧠 Passionate about **problem solving, algorithms, and clean code practices**
-- 🏗️ Applying **Clean Architecture, SOLID principles, and design patterns** in real projects
-- 💻 Experience across **Backend, Desktop (WPF), and Mobile (Flutter)**
-- 🚀 Developed multiple real-world systems using **ASP.NET Core & .NET ecosystem**
-- 🔄 Continuously improving through **practice, projects, and problem solving**
-
-### 🎯 What Makes Me Different
-- 💡 I focus on **understanding how systems work**, not just writing code
-- 🧠 I care about **clean, maintainable, and scalable solutions**
-- 🚀 I learn by **building real projects**, not just watching tutorials
-- 🔍 I pay attention to **details that improve performance and structure**
+| Principle | How I Work |
+| :--- | :--- |
+| **Systems First** | I focus on understanding *why* a system behaves the way it does, not just making code compile. |
+| **Built to Evolve** | Clean Architecture, SOLID principles, Dependency Injection, and design patterns applied in real codebases. |
+| **Learn by Shipping** | Every concept gets battle-tested inside real projects — across Backend, Desktop (WPF), and Mobile (Flutter). |
+| **Details Matter** | Performance, structure, and readability are part of the feature, not an afterthought. |
 
 </details>
 
----
-
-## 🧰 Tech Toolbox
+<br />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,mssql,js,html,css,git,github,postman,flutter,dart" alt="Tech Stack Icons" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06b6d4,50:7c3aed,100:ff2e93&height=4&animation=fadeIn" alt="Vivid Divider" />
+</p>
+
+### `02 // TECH STACK`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/.NET%208-FF2E93?style=for-the-badge" alt=".NET 8" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-E11D74?style=for-the-badge" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/C%23-C026D3?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/EF%20Core-9333EA?style=for-the-badge" alt="EF Core" />
+  <img src="https://img.shields.io/badge/LINQ-7C3AED?style=for-the-badge" alt="LINQ" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Clean%20Architecture-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/EF%20Core%20%26%20LINQ-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/RESTful%20APIs-1E3A8A?style=flat-square&logo=swagger&logoColor=white" />
-  <img src="https://img.shields.io/badge/SOLID%20%26%20DI-0F172A?style=flat-square" />
-  <img src="https://img.shields.io/badge/WPF%20Desktop-512BD4?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-6D28D9?style=for-the-badge" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Clean%20Architecture-4F46E5?style=for-the-badge" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/RESTful%20APIs-2563EB?style=for-the-badge" alt="RESTful APIs" />
+  <img src="https://img.shields.io/badge/SOLID%20%26%20DI-0284C7?style=for-the-badge" alt="SOLID & DI" />
+  <img src="https://img.shields.io/badge/WPF-06B6D4?style=for-the-badge" alt="WPF" />
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-0B0F19?style=flat-square&color=0B0F19&label=MOBILE&labelColor=06B6D4" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0B0F19?style=flat-square&label=LANG&labelColor=2563EB" alt="Dart" />
+  <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-0B0F19?style=flat-square&label=WEB&labelColor=7C3AED" alt="Web" />
+  <img src="https://img.shields.io/badge/Git%20%2F%20GitHub%20%2F%20Postman-0B0F19?style=flat-square&label=TOOLS&labelColor=FF2E93" alt="Tools" />
+</p>
 
-## 🏗️ Featured Projects *(click to expand)*
+<br />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=700&color=FF2E93&background=0B0F19&center=true&vCenter=true&width=720&height=38&lines=STATUS+%2F%2F+Mastering+advanced+.NET+backend+concepts;FOCUS++%2F%2F+System+design%2C+architecture+%26+algorithms;OPEN+++%2F%2F+Freelancing+%26+remote+backend+opportunities" alt="Live Status Ticker" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e93,35:7c3aed,70:2563eb,100:06b6d4&height=4&animation=fadeIn" alt="Vivid Divider" />
+</p>
+
+### `03 // SELECTED PROJECTS`
+
+*Click any project card below to inspect the architecture and highlights.*
 
 <details open>
-<summary><b>🏢 Workspace Management System</b> — <code>.NET 8 · Clean Architecture</code></summary>
+<summary><b>01 &nbsp;—&nbsp; Workspace Management System</b> &nbsp;<code>.NET 8</code> <code>Clean Architecture</code></summary>
 
 <br />
 
-- Backend built using **.NET 8 & Clean Architecture**
-- Designed scalable structure with clear separation of concerns
-- Applied **Repository & Unit of Work** patterns
+A scalable backend platform engineered with strict separation of concerns and long-term maintainability in mind.
+
+- Built on **.NET 8** following **Clean Architecture** boundaries
+- Structured data access using **Repository & Unit of Work** patterns
+- Designed for clean extensibility as features and workflows grow
 
 </details>
 
 <details>
-<summary><b>🛒 LapShop E-Commerce</b> — <code>ASP.NET Core MVC · SQL Server</code></summary>
+<summary><b>02 &nbsp;—&nbsp; LapShop E-Commerce</b> &nbsp;<code>ASP.NET Core MVC</code> <code>SQL Server</code></summary>
 
 <br />
 
-- Full **ASP.NET Core MVC** application
-- Implemented authentication, product management, and business logic
-- Focused on clean and maintainable code structure
+An end-to-end e-commerce web application implementing real storefront workflows from authentication to catalog control.
+
+- Full **ASP.NET Core MVC** architecture
+- Implemented user authentication, product management, and core business logic
+- Focused on clean, readable, and maintainable code structure
 
 </details>
 
 <details>
-<summary><b>📚 Library Management App</b> — <code>Flutter · REST API</code></summary>
+<summary><b>03 &nbsp;—&nbsp; Library Management App</b> &nbsp;<code>Flutter</code> <code>Backend Integration</code></summary>
 
 <br />
 
-- Mobile application built with **Flutter**
-- Integrated with backend services
-- Focused on usability and performance
+A mobile experience connected directly to backend services, built with speed and clarity at the center.
+
+- Cross-platform mobile client written in **Flutter**
+- Integrated seamlessly with backend APIs
+- Prioritized smooth usability and responsive performance
 
 </details>
 
----
-
-## 🎯 Currently Working On
-
-- 🔹 Mastering advanced backend concepts in the **.NET ecosystem**
-- 🔹 Improving **system design & architecture thinking**
-- 🔹 Strengthening **problem solving & algorithms skills**
-- 🔹 Preparing for **freelancing & remote backend opportunities**
-
----
-
-## 📊 GitHub Activity & Stats
+<br />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=8B5CF6&icon_color=512BD4" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=8B5CF6" alt="Top Languages" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06b6d4,50:7c3aed,100:ff2e93&height=4&animation=fadeIn" alt="Vivid Divider" />
+</p>
+
+### `04 // LIVE SIGNAL`
+
+<p align="center">
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=false&hide_border=true&bg_color=0b0f19&title_color=ff2e93&text_color=e2e8f0&ring_color=06b6d4" alt="GitHub Stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0b0f19&title_color=06b6d4&text_color=e2e8f0" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0f172a&ring=8B5CF6&fire=512BD4&currStreakLabel=8B5CF6" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0b0f19&ring=ff2e93&fire=06b6d4&currStreakLabel=06b6d4&currStreakNum=ffffff&sideNums=ffffff&sideLabels=cbd5e1&dates=94a3b8&stroke=7c3aed" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&bg_color=0f172a&color=8B5CF6&line=512BD4&point=ffffff&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0b0f19&color=e2e8f0&line=ff2e93&point=06b6d4&area=true&area_color=7c3aed&hide_border=true" alt="Contribution Activity Graph" />
 </p>
 
-<!-- Uncomment after setting up the snake workflow below -->
+<!-- Uncomment after adding the vivid snake workflow below -->
 <!--
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-vivid.svg" alt="Animated Contribution Snake" />
 </p>
 -->
 
----
+<br />
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512bd4,50:1e3a8a,100:0f172a&height=120&section=footer&text=Build%20it%20clean%2C%20scale%20it%20right.&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=68" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:2563eb,70:7c3aed,100:ff2e93&height=130&section=footer&text=BUILD%20IT%20CLEAN.%20SCALE%20IT%20RIGHT.&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=68" alt="Footer Banner" />
 </p>
